@@ -17,7 +17,7 @@ package no.priv.bang.sampleapp.web.api;
 
 import static org.osgi.service.http.whiteboard.HttpWhiteboardConstants.*;
 
-import javax.servlet.Servlet;
+import jakarta.servlet.Servlet;
 import org.osgi.service.component.annotations.Activate;
 import org.osgi.service.component.annotations.Component;
 import org.osgi.service.component.annotations.Reference;
