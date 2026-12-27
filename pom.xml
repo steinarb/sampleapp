@@ -123,10 +123,13 @@ under the License.
             </dependency>
             <dependency>
                 <groupId>org.apache.shiro</groupId>
-                <artifactId>shiro-bom</artifactId>
+                <artifactId>shiro-core</artifactId>
                 <version>${shiro.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.shiro</groupId>
+                <artifactId>shiro-web</artifactId>
+                <version>${shiro.version}</version>
             </dependency>
             <dependency>
                 <groupId>javax.xml.bind</groupId>
