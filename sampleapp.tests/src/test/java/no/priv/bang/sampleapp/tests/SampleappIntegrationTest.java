@@ -42,7 +42,12 @@ public class SampleappIntegrationTest extends KarafTestSupport {
             .type("xml")
             .classifier("features");
         var options = new Option[] {
-            features(sampleappFeatureRepo)
+            features(sampleappFeatureRepo),
+            editConfigurationFileExtend(
+                "etc/org.ops4j.pax.url.mvn.cfg",
+                "org.ops4j.pax.url.mvn.repositories",
+                ",https://maven.bang.priv.no/repository/@id=bang-priv-no"
+            )
         };
         return Stream.of(super.config(), options).flatMap(Stream::of).toArray(Option[]::new);
     }

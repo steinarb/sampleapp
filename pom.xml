@@ -45,6 +45,13 @@ under the License.
         <module>jacoco-coverage-report</module>
     </modules>
 
+    <repositories>
+        <repository>
+            <id>bang-priv-no</id>
+            <url>https://maven.bang.priv.no/repository/</url>
+        </repository>
+    </repositories>
+
     <properties>
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
         <open-iconic.version>1.1.1</open-iconic.version>
